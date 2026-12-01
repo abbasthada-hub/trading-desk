@@ -1,17 +1,17 @@
 # Desk report
 
-Last run: 2026-11-27 (dry-run)
+Last run: 2026-12-01 (dry-run)
 
 | Measure | Value |
 | --- | --- |
 | Equity | $100,000.00 |
 | Return since first run (2026-11-10) | +0.00% |
 | Deepest drawdown so far | 0.00% (model's 20-year worst: -10.9%) |
-| Trading days recorded | 13 |
+| Trading days recorded | 14 |
 | Orders sent to the broker | 0 |
 | Orders decided in practice mode (not sent) | 21 |
 
-Fewer than 63 trading days recorded, so there is no 13-week comparison yet (13 of 63).
+Fewer than 63 trading days recorded, so there is no 13-week comparison yet (14 of 63).
 
 ## Orders, last 15 runs
 
@@ -45,4 +45,3 @@ No day trades logged yet.
 - 2026-11-21: market was closed today: nothing to do
 - 2026-11-26: market was closed today: nothing to do
 - 2026-11-28: market was closed today: nothing to do
-- 2026-12-01: the market is open: the nightly job only runs after the close
