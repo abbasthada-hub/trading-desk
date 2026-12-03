@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-03",
+ "piece": "day trade",
+ "mode": "dry-run",
+ "errors": [],
+ "equity": 100000.0,
+ "budget": 5000.0,
+ "result_so_far": 0.0,
+ "signal_move": -0.004425736946106151,
+ "prev_close": 738.86,
+ "price_at_10": 735.59,
+ "direction": "down",
+ "status": "first half-hour was down: no trade today"
+}
