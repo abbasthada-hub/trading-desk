@@ -17,9 +17,6 @@ Fewer than 63 trading days recorded, so there is no 13-week comparison yet (17 o
 
 | Date | Sleeve | Side | Shares | Symbol | Why | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-11-17 | pb | buy | 6 | IVV | pullback entry | dry-run |
-| 2026-11-17 | pb | buy | 9 | DIA | pullback entry | dry-run |
-| 2026-11-17 | lv | buy | 59 | UPRO | leveraged pullback entry | dry-run |
 | 2026-11-18 | pb | buy | 6 | IVV | pullback entry | dry-run |
 | 2026-11-18 | lv | buy | 59 | UPRO | leveraged pullback entry | dry-run |
 | 2026-11-20 | tr | buy | 9 | SPY | new holding | dry-run |
@@ -39,3 +36,4 @@ No day trades logged yet.
 - 2026-11-21: market was closed today: nothing to do
 - 2026-11-26: market was closed today: nothing to do
 - 2026-11-28: market was closed today: nothing to do
+- 2026-12-05: market was closed today: nothing to do
