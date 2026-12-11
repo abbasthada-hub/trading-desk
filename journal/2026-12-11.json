@@ -1,8 +1,134 @@
 {
  "date": "2026-12-11",
  "mode": "dry-run",
- "orders_sent": [],
+ "orders_sent": [
+  {
+   "symbol": "VNQ",
+   "qty": 122,
+   "side": "buy",
+   "sleeve": "tr",
+   "reason": "new holding",
+   "client_order_id": "tr-VNQ-20261211-buy",
+   "ref_price": 94.86
+  },
+  {
+   "symbol": "IEF",
+   "qty": 54,
+   "side": "buy",
+   "sleeve": "tr",
+   "reason": "new holding",
+   "client_order_id": "tr-IEF-20261211-buy",
+   "ref_price": 91.73
+  }
+ ],
  "orders_rejected": [],
  "errors": [],
- "status": "the market is open: the nightly job only runs after the close"
+ "weekly_check_reason": "week end",
+ "data_feed": "sip",
+ "equity": 100000.0,
+ "cash": 100000.0,
+ "drawdown_from_peak": 0.0,
+ "new_buying_blocked": false,
+ "week_end_check": true,
+ "decisions": {
+  "pullback": {
+   "IVV": {
+    "decision": "hold",
+    "in_position": false,
+    "days_held": 0,
+    "close": 708.49
+   },
+   "QQQ": {
+    "decision": "hold",
+    "in_position": false,
+    "days_held": 0,
+    "close": 640.57
+   },
+   "IWM": {
+    "decision": "hold",
+    "in_position": false,
+    "days_held": 0,
+    "close": 263.25
+   },
+   "DIA": {
+    "decision": "hold",
+    "in_position": false,
+    "days_held": 0,
+    "close": 490.21
+   }
+  },
+  "trend": {
+   "checked": true,
+   "SPY": {
+    "trend_on": false,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.0
+   },
+   "EFA": {
+    "trend_on": false,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.0
+   },
+   "EEM": {
+    "trend_on": false,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.0
+   },
+   "VNQ": {
+    "trend_on": true,
+    "momentum_pick": true,
+    "current_weight": 0.0,
+    "target_weight": 0.1167
+   },
+   "IEF": {
+    "trend_on": true,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.05
+   },
+   "TLT": {
+    "trend_on": false,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.0
+   },
+   "GLD": {
+    "trend_on": false,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.0
+   },
+   "DBC": {
+    "trend_on": false,
+    "momentum_pick": false,
+    "current_weight": 0.0,
+    "target_weight": 0.0
+   }
+  },
+  "skipped": [],
+  "leveraged": {
+   "UPRO": {
+    "decision": "hold",
+    "signal_from": "IVV",
+    "in_position": false,
+    "days_held": 0
+   },
+   "TQQQ": {
+    "decision": "hold",
+    "signal_from": "QQQ",
+    "in_position": false,
+    "days_held": 0
+   }
+  },
+  "momentum": {
+   "holding": [
+    "VNQ"
+   ]
+  }
+ },
+ "positions": {},
+ "status": "ok"
 }
