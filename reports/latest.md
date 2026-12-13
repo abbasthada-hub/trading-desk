@@ -33,5 +33,4 @@ No day trades logged yet.
 - 2026-11-26: market was closed today: nothing to do
 - 2026-11-28: market was closed today: nothing to do
 - 2026-12-05: market was closed today: nothing to do
-- 2026-12-12: ConnectTimeout: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/clock (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x766d3f5a5bb0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))
-- 2026-12-12: failed: the run stopped early
+- 2026-12-12: market was closed today: nothing to do

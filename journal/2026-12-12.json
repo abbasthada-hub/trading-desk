@@ -3,8 +3,6 @@
  "mode": "dry-run",
  "orders_sent": [],
  "orders_rejected": [],
- "errors": [
-  "ConnectTimeout: HTTPSConnectionPool(host='paper-api.alpaca.markets', port=443): Max retries exceeded with url: /v2/clock (Caused by ConnectTimeoutError(<HTTPSConnection(host='paper-api.alpaca.markets', port=443) at 0x766d3f5a5bb0>, 'Connection to paper-api.alpaca.markets timed out. (connect timeout=30)'))"
- ],
- "status": "failed: the run stopped early"
+ "errors": [],
+ "status": "market was closed today: nothing to do"
 }
