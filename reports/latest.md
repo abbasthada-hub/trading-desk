@@ -34,3 +34,4 @@ No day trades logged yet.
 - 2026-11-28: market was closed today: nothing to do
 - 2026-12-05: market was closed today: nothing to do
 - 2026-12-12: market was closed today: nothing to do
+- 2026-12-15: the market is open: the nightly job only runs after the close
