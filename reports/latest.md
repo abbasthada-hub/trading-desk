@@ -17,7 +17,6 @@ Fewer than 63 trading days recorded, so there is no 13-week comparison yet (28 o
 
 | Date | Sleeve | Side | Shares | Symbol | Why | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-04 | tr | buy | 120 | VNQ | new holding | dry-run |
 | 2026-12-11 | tr | buy | 122 | VNQ | new holding | dry-run |
 | 2026-12-11 | tr | buy | 54 | IEF | new holding | dry-run |
 | 2026-12-18 | tr | buy | 121 | VNQ | new holding | dry-run |
@@ -31,3 +30,4 @@ No day trades logged yet.
 - 2026-12-05: market was closed today: nothing to do
 - 2026-12-12: market was closed today: nothing to do
 - 2026-12-19: market was closed today: nothing to do
+- 2026-12-23: the market is open: the nightly job only runs after the close
